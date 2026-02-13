@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>manualorder</name>
+    <displayName><![CDATA[Pedido manual (sin pasarela)]]></displayName>
+    <version><![CDATA[1.0.0]]></version>
+    <description><![CDATA[Captura datos de contacto desde el carrito y crea el pedido para cierre manual por el equipo de ventas.]]></description>
+    <author><![CDATA[Custom]]></author>
+    <tab><![CDATA[payments_gateways]]></tab>
+	<confirmUninstall><![CDATA[¿Desinstalar el módulo de pedido manual?]]></confirmUninstall>
+    <is_configurable>0</is_configurable>
+    <need_instance>1</need_instance>
+	<limited_countries></limited_countries>
+</module>

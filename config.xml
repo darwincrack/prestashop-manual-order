@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>manualorder</name>
+    <displayName><![CDATA[Pedido manual (sin pasarela)]]></displayName>
+    <version><![CDATA[1.0.0]]></version>
+    <description><![CDATA[Captura datos de contacto desde el carrito y crea el pedido para cierre manual por el equipo de ventas. Sin pasarelas de pago.]]></description>
+    <author><![CDATA[Custom]]></author>
+</module>
